@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShiftLedger · Bahaeddine Ben Mansour</title><meta name="description" content="Un chef d’équipe signale une étiquette manquante. Un collègue consulte encore l’ancienne version. Essayez de libérer le lot depuis cet écran."><meta property="og:title" content="ShiftLedger · Bahaeddine Ben Mansour"><meta property="og:description" content="Un chef d’équipe signale une étiquette manquante. Un collègue consulte encore l’ancienne version. Essayez de libérer le lot depuis cet écran."><meta property="og:image" content="https://mrinsanity7.github.io/montreal.png"><meta property="og:url" content="https://mrinsanity7.github.io/shiftledger-fr.html"><meta property="og:type" content="website">
+<link rel="alternate" hreflang="en-CA" href="https://mrinsanity7.github.io/shiftledger.html"><link rel="stylesheet" href="style.css"></head>
+<body><header><nav class="wrap"><a class="brand" href="index-fr.html"><svg viewBox="0 0 42 30" aria-hidden="true"><path d="M3 21L15 8 27 19 39 5" stroke="#ff804d" stroke-width="3" fill="none"/><g fill="#ffebba"><circle cx="3" cy="21" r="3"/><circle cx="15" cy="8" r="3"/><circle cx="27" cy="19" r="3"/><circle cx="39" cy="5" r="3"/></g></svg>B. Ben Mansour</a>
+<div class="links"><a href="index-fr.html#work">Projets</a><a class="navextra" href="https://www.linkedin.com/in/bahaeddine-ben-mansour-68844b279/">LinkedIn ↗</a><a class="action lang" lang="en" href="shiftledger.html">EN</a></div></nav><div class="wrap case"><p class="eyebrow">04 / Java 21 · Spring Boot · PostgreSQL · Docker</p><h1>ShiftLedger</h1><p class="lead">Un chef d’équipe signale une étiquette manquante. Un collègue consulte encore l’ancienne version. Essayez de libérer le lot depuis cet écran.</p></div></header><main class="wrap">
+<section class="demo"><div class="meta"><h3>Que se passe-t-il quand deux équipes interviennent à la fois?</h3><p>Exemple interactif · données fictives</p></div>
+<div class="board" data-scenario="shiftledger"><div><p id="prompt"></p><div class="controls" id="actions"></div></div><div class="readout" id="readout" aria-live="polite"></div></div>
+<noscript>Activez JavaScript pour essayer cet exemple.</noscript></section>
+<section class="gallery"><p class="eyebrow">6 tests d’intégration</p><h2>Dans ShiftLedger</h2><p>J’ai testé des requêtes simultanées avec PostgreSQL. Un verrou de ligne protège l’historique, un contrôle de version détecte les conflits et la répétition d’une requête renvoie l’événement initial.</p><br><div class="terminal"><span>ShiftLedger / QC-024</span>
+
+POST /api/batches/{id}/events
+
+<span>v0</span>  CREATE    24 pièces
+<span>v1</span>  HOLD      Étiquette manquante
+<b>409 Conflict</b>  Version périmée
+<span>v2</span>  REWORK    Étiquette remplacée
+<span>v3</span>  RELEASE   Vérifié</div></section>
+<div class="meta" style="padding:32px 0"><a href="index-fr.html#work">← Tous les projets</a><a href="spotline-fr.html">Spotline →</a></div></main><script src="examples.js"></script><footer class="wrap"><b>Bahaeddine Ben Mansour</b><div class="links"><a href="https://www.linkedin.com/in/bahaeddine-ben-mansour-68844b279/">LinkedIn ↗</a><a href="https://github.com/Mrinsanity7">GitHub ↗</a><a href="shiftledger.html">English</a></div></footer></body></html>
