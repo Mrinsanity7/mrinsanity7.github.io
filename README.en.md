@@ -10,5 +10,6 @@ Final-year computer science student at UQAM interested in backend development, a
 - [RouteLab](https://mrinsanity7.github.io/routelab.html) — Java 21 · Dijkstra · A* · 11,520 searches checked
 - [Snowshift](https://mrinsanity7.github.io/snowshift.html) — Node.js · JavaScript · SVG · 100 schedules replayed
 - [ShiftLedger](https://mrinsanity7.github.io/shiftledger.html) — Java 21 · Spring Boot · PostgreSQL · Docker · 6 integration tests
+- [BlackBox](https://mrinsanity7.github.io/blackbox.html) — C++17 · Python · WebSockets · JavaScript · 47 automated tests
 
 These demos use fictional data. The application repositories remain private.

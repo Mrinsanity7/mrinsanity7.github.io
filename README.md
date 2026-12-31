@@ -10,5 +10,6 @@
 - [RouteLab](https://mrinsanity7.github.io/routelab-fr.html) — Java 21 · Dijkstra · A* · 11 520 recherches vérifiées
 - [Snowshift](https://mrinsanity7.github.io/snowshift-fr.html) — Node.js · JavaScript · SVG · 100 horaires rejoués
 - [ShiftLedger](https://mrinsanity7.github.io/shiftledger-fr.html) — Java 21 · Spring Boot · PostgreSQL · Docker · 6 tests d’intégration
+- [BlackBox](https://mrinsanity7.github.io/blackbox-fr.html) — C++17 · Python · WebSockets · JavaScript · 47 tests automatisés
 
 Les démonstrations utilisent des données fictives. Les dépôts des applications restent privés.
